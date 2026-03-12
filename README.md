@@ -42,4 +42,7 @@ Bu proje ile
 * Oyunlaştırma mekanikleri
 * Kullanıcı etkileşimini arttıran UI/UX tasarımlarının gösterimi amaçlanmıştır.
 # Kurulum
-Projeyi bilgisayarınıza yükleyip Unity ile açabilir aynı zamanda itch.io sitesinden android cihazınıza indirerek kurulabilir.   
+* Bu depoyu bilgisayarınıza klonlayın.
+* UnityHub üzerinden projeyi açın
+* Scenes/Main üzerinden "Play" butonuna basın
+  Itch.io adresinden de android cihazınıza indirerek kullanmaya başlayabilirsiniz.
